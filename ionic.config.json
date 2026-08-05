@@ -1,0 +1,7 @@
+{
+  "name": "FigurasApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
